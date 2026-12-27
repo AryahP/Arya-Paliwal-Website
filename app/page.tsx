@@ -103,12 +103,8 @@ export default function Home() {
                     at <span className="font-bold"> Princeton </span>
                     </li>
                      <li className="hover:bg-gray-100 p-2 rounded transition-colors cursor-pointer">
-                     undergraduate researcher at PRISM (Princeton Robotic Intelligence and Systems Lab) under Prof. Druv Shah 
+                     undergraduate researcher at PRISM (Princeton Robotic Intelligence and Systems Lab)
                     </li>
-                    <li className="hover:bg-gray-100 p-2 rounded transition-colors cursor-pointer">
-                     working on reducing instruction ambiguity in Physical AI
-                    </li>
-  
                     </ul>
               </p>
               <p className="text-black font-[family-name:var(--font-atkinson)]">
