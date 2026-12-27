@@ -18,7 +18,7 @@ export default function Home() {
             onClick={() => setActiveTab("about")}
             className="relative px-5 py-2 text-black rounded-lg transition-colors font-[family-name:var(--font-atkinson)] group cursor-pointer">
             About
-            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-blue-600 transition-all duration-400 rounded-full ${
+            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-gray-700 transition-all duration-400 rounded-full ${
               activeTab === "about" ? "w-3/4" : "w-0 group-hover:w-3/4"
             }`}></span>
           </button>
@@ -26,7 +26,7 @@ export default function Home() {
             onClick={() => setActiveTab("resume")}
             className="relative px-5 py-2 text-black rounded-lg transition-colors font-[family-name:var(--font-atkinson)] group cursor-pointer">
             Resume
-            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-blue-600 transition-all duration-400 rounded-full ${
+            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-gray-700 transition-all duration-400 rounded-full ${
               activeTab === "resume" ? "w-3/4" : "w-0 group-hover:w-3/4"
             }`}></span>
           </button>
@@ -34,7 +34,7 @@ export default function Home() {
             onClick={() => setActiveTab("project")}
             className="relative px-5 py-2 text-black rounded-lg transition-colors font-[family-name:var(--font-atkinson)] group cursor-pointer">
             Projects
-            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-blue-600 transition-all duration-400 rounded-full ${
+            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-gray-700 transition-all duration-400 rounded-full ${
               activeTab === "project" ? "w-3/4" : "w-0 group-hover:w-3/4"
             }`}></span>
           </button>
@@ -42,7 +42,7 @@ export default function Home() {
             onClick={() => setActiveTab("blog")}
             className="relative px-5 py-2 text-black rounded-lg transition-colors font-[family-name:var(--font-atkinson)] group cursor-pointer">
             Blogs
-            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-blue-600 transition-all duration-400 rounded-full ${
+            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-gray-700 transition-all duration-400 rounded-full ${
               activeTab === "blog" ? "w-3/4" : "w-0 group-hover:w-3/4"
             }`}></span>
           </button>
@@ -50,7 +50,7 @@ export default function Home() {
             onClick={() => setActiveTab("contact")}
             className="relative px-5 py-2 text-black rounded-lg transition-colors font-[family-name:var(--font-atkinson)] group cursor-pointer">
             Contact
-            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-blue-600 transition-all duration-400 rounded-full ${
+            <span className={`absolute left-1/2 -translate-x-1/2 bottom-0 h-[5px] bg-gray-700 transition-all duration-400 rounded-full ${
               activeTab === "contact" ? "w-3/4" : "w-0 group-hover:w-3/4"
             }`}></span>
           </button>
@@ -128,15 +128,25 @@ export default function Home() {
           {activeTab === "resume" && (
             <div className="ml-5 font-[family-name:var(--font-atkinson)]">
               <h2 className="text-lg font-semibold text-black">Resume</h2>
-              <p className="mt-2 text-black">View or download my resume as a PDF.</p>
-              <a
-                href="/resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-5 inline-flex items-center rounded-md bg-blue-600 px-4 py-2 font-semibold text-white transition-colors hover:bg-blue-700"
-              >
-                Open resume (PDF)
-              </a>
+              <p className="mt-2 text-black">View or download my hardware and software resumes as PDFs.</p>
+              <div className="mt-5 flex flex-wrap gap-3">
+                <a
+                  href="/Arya_Paliwal_Hardware.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center rounded-md bg-gray-700 px-4 py-2 font-semibold text-white transition-colors hover:bg-gray-800"
+                >
+                  Hardware 
+                </a>
+                <a
+                  href="/Arya_Paliwal_Software.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center rounded-md bg-gray-700 px-4 py-2 font-semibold text-white transition-colors hover:bg-gray-800"
+                >
+                  Software 
+                </a>
+              </div>
             </div>
           )}
 
