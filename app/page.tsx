@@ -290,16 +290,6 @@ export default function Home() {
                 </ul>
               </p>
 
-
-               <p className="text-black font-[family-name:var(--font-atkinson)] mt-5 ml-5">
-                what i'm looking for
-                <ul className="list-disc ml-6 mt-1">
-                  <li className="hover:bg-gray-100 p-2 rounded transition-colors cursor-pointer">
-                    love being in fast-paced environments and shipping 
-                  </li>
-                </ul>
-              </p>
-
             </>
           )}
         </div>
